@@ -39,7 +39,7 @@ Danach sollten Sie die lokale Kopie im neuen Ordner finden. Sie können einfach 
 
 Immer bevor Sie anfangen öffnen Sie das Terminal und schreiben:
 
-`git pull origin main` 
+`git pull origin master` 
 
 Damit werden die Änderungen in der Cloud heruntergeladen.
 
@@ -47,9 +47,9 @@ Wenn Sie fertig sind:
 
 `git add .`
 
-`git commit -m "Hier können Sie grob sagen, was Sie geändert haben"`
+`git commit -m "Hier können Sie sagen, was Sie geändert haben"`
 
-`git push origin main`
+`git push origin master`
 
 Ihre Änderungen werden in die Cloud hochgeladen. Jedes Commit wird da gespeichert. So kann man die ganze Geschichte der Dateien sehen.
 
