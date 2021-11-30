@@ -10,7 +10,6 @@ In der linken Navbar finden Sie "Extensions". Suchen Sie nach "Scholarly XML" un
 
 ### Git Installieren
 
-
 https://git-scm.com/book/en/v2/Getting-Started-Installing-Git 
 
 ### GitHub Repository Clonen und bearbeiten
@@ -43,7 +42,13 @@ Immer bevor Sie anfangen öffnen Sie das Terminal und schreiben:
 
 Damit werden die Änderungen in der Cloud heruntergeladen.
 
-Wenn Sie fertig sind:
+Vor dem ersten hochladen von Änderungen müssen einmalig noch die Nutzerdaten in Git hinterlegt werden: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+
+Dazu im Terminal mutatis mutandis eingeben:
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
+
+Wenn Änderungen hochgeladen werden sollen:
 
 `git add .`
 
@@ -52,4 +57,6 @@ Wenn Sie fertig sind:
 `git push origin master`
 
 Ihre Änderungen werden in die Cloud hochgeladen. Jedes Commit wird da gespeichert. So kann man die ganze Geschichte der Dateien sehen.
+
+Alternativ kann man die Änderungen auch über den Bereich Source Control im Code Editor erst als Stage, dann als Commit übernehmen.
 
