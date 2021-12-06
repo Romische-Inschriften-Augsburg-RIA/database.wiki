@@ -54,7 +54,7 @@ Wenn Änderungen hochgeladen werden sollen:
 
 `git commit -m "Hier können Sie sagen, was Sie geändert haben"`
 
-`git push origin master`
+`git push origin main`
 
 Ihre Änderungen werden in die Cloud hochgeladen. Jedes Commit wird da gespeichert. So kann man die ganze Geschichte der Dateien sehen.
 
