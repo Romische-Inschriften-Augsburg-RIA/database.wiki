@@ -38,7 +38,7 @@ Danach sollten Sie die lokale Kopie im neuen Ordner finden. Sie können einfach 
 
 Immer bevor Sie anfangen öffnen Sie das Terminal und schreiben:
 
-`git pull origin master` 
+`git pull origin main` 
 
 Damit werden die Änderungen in der Cloud heruntergeladen.
 
